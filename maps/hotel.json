@@ -1,0 +1,371 @@
+{
+  "id": "hotel",
+  "name": "GRAND HOTEL",
+  "subtitle": "Lobby, back offices and the first floor",
+  "description": "A lobby under a gallery, staff rooms opening one into the next, and a dog-leg corridor upstairs.",
+  "glb": "/maps/hotel.glb",
+  "previewColor": "#9c4f4f",
+  "bounds": {
+    "min": [
+      -24,
+      0,
+      -14
+    ],
+    "max": [
+      24,
+      7.3,
+      14
+    ]
+  },
+  "lighting": {
+    "sky": "#2a1c1c",
+    "fog": "#3a2626",
+    "fogNear": 24,
+    "fogFar": 78,
+    "ambient": "#e2c7b8",
+    "sun": "#fff0dc"
+  },
+  "spawns": [
+    {
+      "position": [
+        -21,
+        0,
+        -11
+      ],
+      "yaw": -2.0533096218173736
+    },
+    {
+      "position": [
+        21,
+        0,
+        -11
+      ],
+      "yaw": 2.0533096218173736
+    },
+    {
+      "position": [
+        -17,
+        0,
+        3
+      ],
+      "yaw": -1.396124127786657
+    },
+    {
+      "position": [
+        3,
+        0,
+        5
+      ],
+      "yaw": 0.5404195002705842
+    },
+    {
+      "position": [
+        -21,
+        0,
+        11
+      ],
+      "yaw": -1.0882830317724197
+    },
+    {
+      "position": [
+        21,
+        0,
+        11
+      ],
+      "yaw": 1.0882830317724197
+    },
+    {
+      "position": [
+        3,
+        3.6,
+        3
+      ],
+      "yaw": 0.7853981633974483
+    }
+  ],
+  "pickups": [
+    {
+      "kind": "weapon",
+      "weaponId": "silenced_pistol",
+      "position": [
+        11,
+        0.2,
+        -11
+      ]
+    },
+    {
+      "kind": "armor",
+      "position": [
+        -19,
+        0.2,
+        -5
+      ]
+    },
+    {
+      "kind": "ammo",
+      "position": [
+        17,
+        0.2,
+        -5
+      ]
+    },
+    {
+      "kind": "weapon",
+      "weaponId": "smg",
+      "position": [
+        17,
+        0.2,
+        3
+      ]
+    },
+    {
+      "kind": "weapon",
+      "weaponId": "shotgun",
+      "position": [
+        -3,
+        3.8000000000000003,
+        -3
+      ]
+    },
+    {
+      "kind": "armor",
+      "position": [
+        3,
+        3.8000000000000003,
+        5
+      ]
+    },
+    {
+      "kind": "weapon",
+      "weaponId": "magnum",
+      "position": [
+        -5,
+        0.2,
+        7
+      ]
+    },
+    {
+      "kind": "ammo",
+      "position": [
+        -5,
+        0.2,
+        -11
+      ]
+    },
+    {
+      "kind": "weapon",
+      "weaponId": "assault_rifle",
+      "position": [
+        -19,
+        0.2,
+        11
+      ]
+    },
+    {
+      "kind": "armor",
+      "position": [
+        7,
+        3.8000000000000003,
+        -11
+      ]
+    },
+    {
+      "kind": "ammo",
+      "position": [
+        -11,
+        3.8000000000000003,
+        7
+      ]
+    },
+    {
+      "kind": "weapon",
+      "weaponId": "proximity_mine",
+      "position": [
+        5,
+        0.2,
+        1
+      ]
+    },
+    {
+      "kind": "ammo",
+      "position": [
+        -11,
+        3.8000000000000003,
+        -11
+      ]
+    },
+    {
+      "kind": "weapon",
+      "weaponId": "compact_smg",
+      "position": [
+        11,
+        0.2,
+        11
+      ]
+    },
+    {
+      "kind": "armor",
+      "position": [
+        -13,
+        0.2,
+        3
+      ]
+    },
+    {
+      "kind": "ammo",
+      "position": [
+        -7,
+        0.2,
+        -3
+      ]
+    }
+  ],
+  "props": [
+    {
+      "kind": "sofa",
+      "position": [
+        -7,
+        0,
+        -11.35
+      ],
+      "yaw": 0
+    },
+    {
+      "kind": "sofa",
+      "position": [
+        -1,
+        0,
+        -11.35
+      ],
+      "yaw": 0
+    },
+    {
+      "kind": "crate",
+      "position": [
+        -17,
+        0,
+        -9
+      ],
+      "yaw": 0.06
+    },
+    {
+      "kind": "crate",
+      "position": [
+        -5,
+        0,
+        -5
+      ],
+      "yaw": -0.12
+    },
+    {
+      "kind": "crate",
+      "position": [
+        -3,
+        0,
+        -5
+      ],
+      "yaw": 0.06
+    },
+    {
+      "kind": "planter",
+      "position": [
+        -9,
+        0,
+        -3
+      ],
+      "yaw": 0
+    },
+    {
+      "kind": "planter",
+      "position": [
+        1,
+        0,
+        -3
+      ],
+      "yaw": 0
+    },
+    {
+      "kind": "sofa",
+      "position": [
+        3,
+        0,
+        0.6499999999999999
+      ],
+      "yaw": 0
+    },
+    {
+      "kind": "crate",
+      "position": [
+        -7,
+        0,
+        3
+      ],
+      "yaw": -0.12
+    },
+    {
+      "kind": "crate",
+      "position": [
+        -5,
+        0,
+        3
+      ],
+      "yaw": 0.06
+    },
+    {
+      "kind": "sofa",
+      "position": [
+        -15,
+        0,
+        10.65
+      ],
+      "yaw": 0
+    },
+    {
+      "kind": "planter",
+      "position": [
+        13,
+        0,
+        11
+      ],
+      "yaw": 0
+    }
+  ],
+  "nav": {
+    "cell": 2,
+    "storey": 3.6,
+    "rows": 14,
+    "cols": 24,
+    "lower": [
+      "########################",
+      "#S....#.q..q...D.W#...S#",
+      "#..c..D..p..p.^#..#....#",
+      "#.....#.......^#..D....#",
+      "#.A...#..cc...^#.##.M..#",
+      "###D###f....f..#.###D###",
+      "#.....####D#####.......#",
+      "#.###.#....#.q.#.#####.#",
+      "#.#S#.#.cc.D...#.#..W#.#",
+      "#.#.#.#....#.S.D.#.###.#",
+      "#...#.###.##...#.D.....#",
+      "##.##...#.######.#####.#",
+      "#S..q...>>>....D..f...S#",
+      "########################"
+    ],
+    "upper": [
+      "########################",
+      "######.ooooooo..########",
+      "######.ooooooos.########",
+      "######.ooooooos.########",
+      "######.ooooooos.########",
+      "######....W.....########",
+      "######.#################",
+      "######.#####...#########",
+      "######.....D.S.#########",
+      "######.#####.A.#########",
+      "######......############",
+      "###########.############",
+      "########sss.############",
+      "########################"
+    ]
+  }
+}
