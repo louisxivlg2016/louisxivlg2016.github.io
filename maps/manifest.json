@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "maps": [
+    {
+      "id": "depot",
+      "name": "METRO DEPOT",
+      "subtitle": "Maintenance sheds under the city",
+      "description": "A pillared engine hall ringed by a catwalk, with a knot of service corridors behind it.",
+      "glb": "/maps/depot.glb",
+      "meta": "/maps/depot.json",
+      "previewColor": "#4c6d7a"
+    },
+    {
+      "id": "carpark",
+      "name": "CAR PARK",
+      "subtitle": "Two decks of bare concrete",
+      "description": "Pillared parking bays below, an open roof deck above, and a crooked stair corridor between them.",
+      "glb": "/maps/carpark.glb",
+      "meta": "/maps/carpark.json",
+      "previewColor": "#7d6b57"
+    },
+    {
+      "id": "warehouse",
+      "name": "DOCK WAREHOUSE",
+      "subtitle": "Crate stacks under a gantry",
+      "description": "A tall storage hall crossed by a steel gantry, offices upstairs and stock rooms off a back corridor.",
+      "glb": "/maps/warehouse.glb",
+      "meta": "/maps/warehouse.json",
+      "previewColor": "#8a6a45"
+    },
+    {
+      "id": "museum",
+      "name": "CITY MUSEUM",
+      "subtitle": "Galleries round a great hall",
+      "description": "A columned hall under a balcony, side galleries, and narrow passages that double back on themselves.",
+      "glb": "/maps/museum.glb",
+      "meta": "/maps/museum.json",
+      "previewColor": "#b89a5a"
+    },
+    {
+      "id": "vault",
+      "name": "BANK VAULT",
+      "subtitle": "Lobby, back corridors and the strongroom",
+      "description": "A banking hall under a gallery, a maze of staff corridors, and a strongroom with a door at each end.",
+      "glb": "/maps/vault.glb",
+      "meta": "/maps/vault.json",
+      "previewColor": "#51627e"
+    },
+    {
+      "id": "hotel",
+      "name": "GRAND HOTEL",
+      "subtitle": "Lobby, back offices and the first floor",
+      "description": "A lobby under a gallery, staff rooms opening one into the next, and a dog-leg corridor upstairs.",
+      "glb": "/maps/hotel.glb",
+      "meta": "/maps/hotel.json",
+      "previewColor": "#9c4f4f"
+    },
+    {
+      "id": "station",
+      "name": "METRO STATION",
+      "subtitle": "Platform hall and the rooms behind it",
+      "description": "A long pillared platform under a footbridge, and a warren of staff passages at the back.",
+      "glb": "/maps/station.glb",
+      "meta": "/maps/station.json",
+      "previewColor": "#3f7f6a"
+    },
+    {
+      "id": "port",
+      "name": "HARBOUR QUAY",
+      "subtitle": "A container yard under the open sky",
+      "description": "Container stacks in an open yard, a steel deck across it, and the harbour office with a roof terrace.",
+      "glb": "/maps/port.glb",
+      "meta": "/maps/port.json",
+      "previewColor": "#3c6f9c"
+    },
+    {
+      "id": "field",
+      "name": "OPEN FIELD",
+      "subtitle": "Open grassland",
+      "description": "A wide, flat meadow. No walls, roofs or cover. Cross an edge to return on the opposite side.",
+      "glb": "/maps/field.glb",
+      "meta": "/maps/field.json",
+      "previewColor": "#92b95d"
+    }
+  ]
+}

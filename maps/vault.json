@@ -1,0 +1,355 @@
+{
+  "id": "vault",
+  "name": "BANK VAULT",
+  "subtitle": "Lobby, back corridors and the strongroom",
+  "description": "A banking hall under a gallery, a maze of staff corridors, and a strongroom with a door at each end.",
+  "glb": "/maps/vault.glb",
+  "previewColor": "#51627e",
+  "bounds": {
+    "min": [
+      -24,
+      0,
+      -14
+    ],
+    "max": [
+      24,
+      7.3,
+      14
+    ]
+  },
+  "lighting": {
+    "sky": "#141a26",
+    "fog": "#1a2232",
+    "fogNear": 22,
+    "fogFar": 72,
+    "ambient": "#a9b8d2",
+    "sun": "#e4ecff"
+  },
+  "spawns": [
+    {
+      "position": [
+        -21,
+        0,
+        -11
+      ],
+      "yaw": -2.0533096218173736
+    },
+    {
+      "position": [
+        21,
+        0,
+        -11
+      ],
+      "yaw": 2.0533096218173736
+    },
+    {
+      "position": [
+        -17,
+        0,
+        -1
+      ],
+      "yaw": -1.6295521495106193
+    },
+    {
+      "position": [
+        13,
+        0,
+        -1
+      ],
+      "yaw": 1.6475682180646747
+    },
+    {
+      "position": [
+        -21,
+        0,
+        11
+      ],
+      "yaw": -1.0882830317724197
+    },
+    {
+      "position": [
+        21,
+        0,
+        11
+      ],
+      "yaw": 1.0882830317724197
+    },
+    {
+      "position": [
+        -3,
+        3.6,
+        -5
+      ],
+      "yaw": -2.601173153319209
+    }
+  ],
+  "pickups": [
+    {
+      "kind": "weapon",
+      "weaponId": "pdw",
+      "position": [
+        -1,
+        0.2,
+        -11
+      ]
+    },
+    {
+      "kind": "ammo",
+      "position": [
+        -19,
+        0.2,
+        -5
+      ]
+    },
+    {
+      "kind": "armor",
+      "position": [
+        21,
+        0.2,
+        -5
+      ]
+    },
+    {
+      "kind": "weapon",
+      "weaponId": "gold_pistol",
+      "position": [
+        -17,
+        0.2,
+        3
+      ]
+    },
+    {
+      "kind": "weapon",
+      "weaponId": "auto_shotgun",
+      "position": [
+        13,
+        0.2,
+        7
+      ]
+    },
+    {
+      "kind": "weapon",
+      "weaponId": "assault_rifle",
+      "position": [
+        3,
+        3.8000000000000003,
+        -5
+      ]
+    },
+    {
+      "kind": "armor",
+      "position": [
+        1,
+        3.8000000000000003,
+        7
+      ]
+    },
+    {
+      "kind": "weapon",
+      "weaponId": "laser_rifle",
+      "position": [
+        -3,
+        0.2,
+        7
+      ]
+    },
+    {
+      "kind": "ammo",
+      "position": [
+        -9,
+        3.8000000000000003,
+        -11
+      ]
+    },
+    {
+      "kind": "weapon",
+      "weaponId": "remote_mine",
+      "position": [
+        11,
+        0.2,
+        -11
+      ]
+    },
+    {
+      "kind": "armor",
+      "position": [
+        5,
+        0.2,
+        -1
+      ]
+    },
+    {
+      "kind": "ammo",
+      "position": [
+        -7,
+        3.8000000000000003,
+        -1
+      ]
+    },
+    {
+      "kind": "weapon",
+      "weaponId": "machine_pistol",
+      "position": [
+        -11,
+        0.2,
+        -11
+      ]
+    },
+    {
+      "kind": "ammo",
+      "position": [
+        -7,
+        0.2,
+        -1
+      ]
+    },
+    {
+      "kind": "weapon",
+      "weaponId": "pdw",
+      "position": [
+        -13,
+        0.2,
+        11
+      ]
+    },
+    {
+      "kind": "armor",
+      "position": [
+        9,
+        3.8000000000000003,
+        -11
+      ]
+    }
+  ],
+  "props": [
+    {
+      "kind": "sofa",
+      "position": [
+        -5,
+        0,
+        -11.35
+      ],
+      "yaw": 0
+    },
+    {
+      "kind": "sofa",
+      "position": [
+        3,
+        0,
+        -11.35
+      ],
+      "yaw": 0
+    },
+    {
+      "kind": "crate",
+      "position": [
+        -17,
+        0,
+        -9
+      ],
+      "yaw": 0.06
+    },
+    {
+      "kind": "crate",
+      "position": [
+        -15,
+        0,
+        -9
+      ],
+      "yaw": -0.06
+    },
+    {
+      "kind": "planter",
+      "position": [
+        -7,
+        0,
+        -5
+      ],
+      "yaw": 0
+    },
+    {
+      "kind": "planter",
+      "position": [
+        7,
+        0,
+        -5
+      ],
+      "yaw": 0
+    },
+    {
+      "kind": "crate",
+      "position": [
+        11,
+        0,
+        3
+      ],
+      "yaw": 0,
+      "scale": 1.3
+    },
+    {
+      "kind": "crate",
+      "position": [
+        11.15,
+        1.43,
+        2.9
+      ],
+      "yaw": 0
+    },
+    {
+      "kind": "showcase",
+      "position": [
+        15,
+        0,
+        3
+      ],
+      "yaw": 0
+    },
+    {
+      "kind": "showcase",
+      "position": [
+        9,
+        0,
+        9
+      ],
+      "yaw": 0
+    }
+  ],
+  "nav": {
+    "cell": 2,
+    "storey": 3.6,
+    "rows": 14,
+    "cols": 24,
+    "lower": [
+      "########################",
+      "#S.....#.q.W.q..#.....S#",
+      "#..cc..D........D..p...#",
+      "#......#..p..p..#......#",
+      "#.M....#f......f#<<<..A#",
+      "###D######D##########D##",
+      "#..S...#....#.....S....#",
+      "#.####.#.##.#.########.#",
+      "#.#W...#.#..#.#..C.g.#.#",
+      "#.#.####.#.##.D......D.#",
+      "#.#......#....#...W..#.#",
+      "#.######.######.g....#.#",
+      "#S.......>>>##########S#",
+      "########################"
+    ],
+    "upper": [
+      "########################",
+      "#######..........#######",
+      "#######.oooooooo.#######",
+      "#######.oooooooo.#######",
+      "#######...S..W...sss####",
+      "########.###############",
+      "########.###############",
+      "########.###############",
+      "########...#############",
+      "##########.#############",
+      "##########..A###########",
+      "############.###########",
+      "#########sss.###########",
+      "########################"
+    ]
+  }
+}
