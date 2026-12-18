@@ -1,0 +1,1 @@
+import{r as e}from"./framework-D_rUT4EX.js";import t from"./gnm-check-DpBBQIqQ.js";var n=e();function r(){return(0,n.jsx)(t,{initial:`survivor`,photo:null,close:()=>window.location.assign(`/`)})}export{r as default};

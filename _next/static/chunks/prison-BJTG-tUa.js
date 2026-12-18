@@ -1,0 +1,1 @@
+import{i as e}from"./page-CNYaY9pp.js";export{e as prison};

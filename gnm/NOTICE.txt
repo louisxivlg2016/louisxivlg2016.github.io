@@ -1,0 +1,13 @@
+GNM Check · City and Battle
+Google GNM Head v4, Copyright 2026 Google LLC, Apache License 2.0
+https://github.com/google/gnm
+Modified assets: head, editor, edges, game, rig and identities contain GNM
+geometry, sampled identities and expressions, and a reduced identity basis.
+The custom neckline, rig controls, skin shader and sparse photo fit are
+specific to the game. Editor controls are adapted from Google GNM Head
+docs/head/assets/sec5_widget.js with custom game joint and shader controls. This does not run Google's GNM Prediction stack.
+License: /gnm/LICENSE.txt
+
+Google MediaPipe Tasks Vision and Face Landmarker
+https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker
+License: /gnm/MEDIAPIPE-LICENSE.txt

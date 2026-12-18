@@ -1,0 +1,1 @@
+function e(e){return new Worker(`/_next/static/worker-CnSv6KVj.js`,{name:e?.name})}export{e as default};
